@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-08",
   "source": {
     "name": "기상청 지진정보 OPEN-API",
     "url": "https://apihub.kma.go.kr/apiList.do?seqApi=7",
     "note": "국내 지진정보의 발표 기준과 API 제공 범위는 원천기관 안내를 따른다."
   },
   "summary": {
-    "recordCount": 1800,
+    "recordCount": 1803,
     "periodStart": "2005-02-03",
-    "periodEnd": "2026-12-07",
+    "periodEnd": "2026-12-08",
     "meanMagnitude": 2.48,
     "medianMagnitude": 2.4,
     "maxMagnitude": 5.8,
     "maxMagnitudeDate": "2016-09-12",
     "maxMagnitudeLocation": "경북 경주시 남남서쪽 8.7km 지역",
     "depthValidCount": 1276,
-    "depthValidShare": 70.9,
+    "depthValidShare": 70.8,
     "depthMeanKm": 14.3,
-    "seaCount": 750,
-    "seaShare": 41.7
+    "seaCount": 753,
+    "seaShare": 41.8
   },
   "yearlyCounts": [
     {
@@ -108,7 +108,7 @@
     },
     {
       "year": 2026,
-      "count": 64
+      "count": 67
     }
   ],
   "monthlyCounts": [
@@ -158,13 +158,13 @@
     },
     {
       "month": 12,
-      "count": 139
+      "count": 142
     }
   ],
   "topRegions": [
     {
       "region": "경북",
-      "count": 579
+      "count": 580
     },
     {
       "region": "북한",
@@ -172,11 +172,11 @@
     },
     {
       "region": "전남",
-      "count": 188
+      "count": 189
     },
     {
       "region": "제주",
-      "count": 132
+      "count": 133
     },
     {
       "region": "충남",
@@ -216,8 +216,8 @@
     }
   ],
   "latestEvent": {
-    "datetime": "2026-12-07 00:42:18",
-    "magnitude": 2.1,
-    "location": "전남광주 신안군 흑산도 남남동쪽 13km 해역"
+    "datetime": "2026-12-08 11:03:10",
+    "magnitude": 2.2,
+    "location": "제주 서귀포시 남남서쪽 40km 해역"
   }
 }

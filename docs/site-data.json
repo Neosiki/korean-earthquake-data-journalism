@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-09",
   "source": {
     "name": "기상청 지진정보 OPEN-API",
     "url": "https://apihub.kma.go.kr/apiList.do?seqApi=7",
     "note": "국내 지진정보의 발표 기준과 API 제공 범위는 원천기관 안내를 따른다."
   },
   "summary": {
-    "recordCount": 1803,
+    "recordCount": 1804,
     "periodStart": "2005-02-03",
-    "periodEnd": "2026-12-08",
+    "periodEnd": "2026-12-09",
     "meanMagnitude": 2.48,
     "medianMagnitude": 2.4,
     "maxMagnitude": 5.8,
     "maxMagnitudeDate": "2016-09-12",
     "maxMagnitudeLocation": "경북 경주시 남남서쪽 8.7km 지역",
     "depthValidCount": 1276,
-    "depthValidShare": 70.8,
+    "depthValidShare": 70.7,
     "depthMeanKm": 14.3,
-    "seaCount": 753,
+    "seaCount": 754,
     "seaShare": 41.8
   },
   "yearlyCounts": [
@@ -108,7 +108,7 @@
     },
     {
       "year": 2026,
-      "count": 67
+      "count": 68
     }
   ],
   "monthlyCounts": [
@@ -158,7 +158,7 @@
     },
     {
       "month": 12,
-      "count": 142
+      "count": 143
     }
   ],
   "topRegions": [
@@ -172,7 +172,7 @@
     },
     {
       "region": "전남",
-      "count": 189
+      "count": 190
     },
     {
       "region": "제주",
@@ -216,8 +216,8 @@
     }
   ],
   "latestEvent": {
-    "datetime": "2026-12-08 11:03:10",
-    "magnitude": 2.2,
-    "location": "제주 서귀포시 남남서쪽 40km 해역"
+    "datetime": "2026-12-09 15:51:30",
+    "magnitude": 2.4,
+    "location": "전남광주 여수시 거문도 남동쪽 94km 해역"
   }
 }

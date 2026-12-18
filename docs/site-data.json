@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-18",
   "source": {
     "name": "기상청 지진정보 OPEN-API",
     "url": "https://apihub.kma.go.kr/apiList.do?seqApi=7",
     "note": "국내 지진정보의 발표 기준과 API 제공 범위는 원천기관 안내를 따른다."
   },
   "summary": {
-    "recordCount": 1805,
+    "recordCount": 1806,
     "periodStart": "2005-02-03",
-    "periodEnd": "2026-12-10",
+    "periodEnd": "2026-12-18",
     "meanMagnitude": 2.48,
     "medianMagnitude": 2.4,
     "maxMagnitude": 5.8,
@@ -108,7 +108,7 @@
     },
     {
       "year": 2026,
-      "count": 69
+      "count": 70
     }
   ],
   "monthlyCounts": [
@@ -158,7 +158,7 @@
     },
     {
       "month": 12,
-      "count": 144
+      "count": 145
     }
   ],
   "topRegions": [
@@ -216,8 +216,8 @@
     }
   ],
   "latestEvent": {
-    "datetime": "2026-12-10 20:58:26",
-    "magnitude": 2.1,
-    "location": "제주 제주시 서쪽 57km 해역"
+    "datetime": "2026-12-18 10:26:26",
+    "magnitude": 2.0,
+    "location": "대구 군위군 남남동쪽 10km 지역"
   }
 }
